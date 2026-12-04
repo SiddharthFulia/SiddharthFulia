@@ -16,12 +16,12 @@
 <line x1="360.0" y1="370.0" x2="143.3" y2="331.8" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
 <line x1="360.0" y1="370.0" x2="218.6" y2="201.5" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
   </g>
-  <polygon points="360.0,150.0 402.4,319.4 502.3,344.9 417.2,403.0 402.3,486.2 337.4,432.0 302.8,403.0 295.0,358.5 317.6,319.4" fill="rgba(34,197,94,0.25)" stroke="#22c55e" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="360.0,150.0 402.4,319.4 502.2,344.9 417.2,403.0 402.2,486.1 337.4,432.0 302.8,403.0 295.0,358.5 317.6,319.4" fill="rgba(34,197,94,0.25)" stroke="#22c55e" stroke-width="2" stroke-linejoin="round" />
   <circle cx="360.0" cy="150.0" r="3.5" fill="#22c55e" />
 <circle cx="402.4" cy="319.4" r="3.5" fill="#22c55e" />
-<circle cx="502.3" cy="344.9" r="3.5" fill="#22c55e" />
+<circle cx="502.2" cy="344.9" r="3.5" fill="#22c55e" />
 <circle cx="417.2" cy="403.0" r="3.5" fill="#22c55e" />
-<circle cx="402.3" cy="486.2" r="3.5" fill="#22c55e" />
+<circle cx="402.2" cy="486.1" r="3.5" fill="#22c55e" />
 <circle cx="337.4" cy="432.0" r="3.5" fill="#22c55e" />
 <circle cx="302.8" cy="403.0" r="3.5" fill="#22c55e" />
 <circle cx="295.0" cy="358.5" r="3.5" fill="#22c55e" />
