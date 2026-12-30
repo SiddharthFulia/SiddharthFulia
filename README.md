@@ -1,8 +1,8 @@
-[![MasterHead](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=14,27,2&height=280&section=header&text=Siddharth%20Fulia&fontSize=70&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Founding%20Engineer%20%7C%20ML%20Researcher%20%7C%20Full%20Stack%20Developer&descAlignY=55&descSize=18)](https://siddharthfulia.com)
+[![MasterHead](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=14,27,2&height=280&section=header&text=Siddharth%20Fulia&fontSize=70&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20AI%20Engineer%20%7C%20Founding%20Engineer%20%7C%20ML%20Researcher&descAlignY=55&descSize=18)](https://siddharthfulia.com)
 
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=22C55E&center=true&vCenter=true&width=600&lines=Founding+Engineer+%40+Passionfruit+(NY);ML+Researcher+%40+IIT+Patna;CodeChef+5-Star+%7C+Rating+2114;Meta+Hacker+Cup+2025+%7C+Rank+186;Building+AI-powered+products;3+Research+Publications)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=22C55E&center=true&vCenter=true&width=600&lines=Full-Stack+AI+Engineer;Founding+Engineer+%40+Passionfruit+(NY);ML+Researcher+%40+IIT+Patna;CodeChef+5-Star+%7C+Rating+2114;Meta+Hacker+Cup+2025+%7C+Rank+186;Building+AI-powered+products;3+Research+Publications)
 
 </div>
 
@@ -25,7 +25,7 @@
 
 <img align="right" alt="Coding" width="360" src="https://c.tenor.com/-UygBh3nnfEAAAAC/coding.gif">
 
-**Founding Engineer** at [Passionfruit (NY)](https://www.linkedin.com/company/getpassionfruit/posts/?feedView=all) — building scalable full-stack products, AI-driven analytics, and data platforms.
+**Full-Stack AI Engineer.** Founding Engineer at [Passionfruit (NY)](https://www.linkedin.com/company/getpassionfruit/posts/?feedView=all) — building scalable full-stack products, AI-driven analytics, and data platforms.
 
 **ML Research Intern** at [IIT Patna](https://www.iitp.ac.in/) — graph neural networks for blockchain phishing detection.
 
